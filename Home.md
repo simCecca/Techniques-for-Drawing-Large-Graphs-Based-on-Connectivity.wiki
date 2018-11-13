@@ -1,13 +1,16 @@
 #  Techniques for Drawing Large Graphs Based on Connectivity
-in questo progetto è stata studiata la visualizzazione di grafi di grandi dimensioni attraverso uno studio innovativo fondato su delle tecniche di visualizzazione che si basano sulla connettività del grafo
+In this project the visualization of large graphs was studied through an innovative study founded on visualization techniques that are based on the connectivity of the graph.
 
 ## Try and read about it:
 * Try It: http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/index.html
-* Read about it: http://simonececcarelli.altervista.org/TesiMagistrale/SimoneCeccarelliTesiMagistrale.pdf  (Italian)
+* Read about it: 
+   * http://simonececcarelli.altervista.org/TesiMagistrale/SimoneCeccarelliTesiMagistrale.pdf  (Italian)
+   * continue to read (English)
 
 ## Big Graph Drawing
-La visualizzazione di strutture dati concettualmente complesse è uno dei principali obiettivi per molte applicazioni. L'avvento dei big data ha prodotto grandi e complesse reti, le quali fanno sì che i sistemi tradizionali di visualizzazione le rendano troppo sofisticate per essere comprese nel dettaglio dall'utente finale.
-la visualizzazione deve poter permettere all'utente finale di andare a percepire tutte le strutture nascoste nella rete, superando i limiti della percezione umana e consentendo l'analisi di strutture complesse
+The visualization of conceptually complex data structures is one of the main objectives for many applications.
+The advent of big data has produced large and complex networks, which means that traditional visualization systems make them too sophisticated to be included in the final detail.
+Visualization must allow the end user to perceive all the hidden structures in the network, overcoming the limits of human perception and allowing the analysis of complex structures.
 
 ## The connectivity is important
 Per ottenere una visualizzazione efficace, lo scopo è stato quello di identificare delle Tecniche per La Visualizzazione di Grafi di Grandi Dimensioni Basate sulla Connettività. La connettività è una delle caratteristiche più di rilievo di un grafo poiché:
