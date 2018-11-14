@@ -19,4 +19,7 @@ To obtain an effective visualization, the purpose was to identify techniques for
 * It is relevant in the theory of graphs and visualization algorithms, since very often it is possible to take a generic problem concerning any graph, and reduce it to its bi- & tri-connected components.
 * The structure of a graph's connectivity is planar and gives a high level abstraction of the various components.
 
+## Analysis and Visualization Techniques
+
+
 # **** CONTINUE ****
