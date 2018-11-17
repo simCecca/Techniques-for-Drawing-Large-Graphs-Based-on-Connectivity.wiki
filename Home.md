@@ -22,4 +22,5 @@ To obtain an effective visualization, the purpose was to identify techniques for
 ## Analysis and Visualization Techniques
 
 
-# **** CONTINUE ****
+# **** under construction ****
+## end of the wiki estimated for 20/11
