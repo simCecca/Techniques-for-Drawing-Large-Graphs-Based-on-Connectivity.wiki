@@ -29,5 +29,13 @@ two new visualization metaphors have been devised.
 1. The graph can also be analyzed by means of a space filling representation, in which intuitiveness is acquired and the parent-child relationship of the various blocks of the structure deriving from the bi- & tri-connected components of the graph under this metaphor is taken into account.
 ![treemap](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/notredamimplicitt.png)
 2. New visualization metaphor for large graphs based on connectivity, which makes use of visualization requirements, studied and conceived specifically in this project to solve this problem.
+    * the use of appropriate channels for human perception (such as the connection and color channel) to ensure that attention is immediately paid to certain characteristics of the graph
+    * maintain distinct design levels: distinct concepts on distinct levels, thus creating a layered design
+    * It is then important to choose the root appropriately so that the best possible area can be used
+    * strategies to make information appreciable with different orders of magnitude, such as the size of the various nodes and the subdivision of the space to the various sets of nodes
+    * As far as the area is concerned, space must be exploited by personalizing it, without losing the concept of level, thus going to be inspired by a logarithmic spiral
+
+![spirale](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/internet.png)
+
 # **** under construction ****
 ## end of the wiki estimated for 20/11
