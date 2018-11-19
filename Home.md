@@ -5,6 +5,7 @@ In this project the visualization of large graphs was studied through an innovat
 * Try It: http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/index.html
 * Read about it: 
    * http://simonececcarelli.altervista.org/TesiMagistrale/SimoneCeccarelliTesiMagistrale.pdf  (Italian)
+   * Thesis presentation: http://simonececcarelli.altervista.org/TesiMagistrale/presentazioneSimoneCeccarelli.pptx (Italian)
    * continue to read (English)
 
 ## Big Graph Drawing
