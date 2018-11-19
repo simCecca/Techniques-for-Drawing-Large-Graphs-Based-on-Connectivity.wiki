@@ -34,6 +34,8 @@ two new visualization metaphors have been devised.
     * It is then important to choose the root appropriately so that the best possible area can be used
     * strategies to make information appreciable with different orders of magnitude, such as the size of the various nodes and the subdivision of the space to the various sets of nodes
     * As far as the area is concerned, space must be exploited by personalizing it, without losing the concept of level, thus going to be inspired by a logarithmic spiral
+    * One of the most important aspects is the intelligent reduction of the nodes, leaving their implicit semantics in the graph
+    * Interaction with the graph, being able to zoom and drag.
 
 ![spirale](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/internet.png)
 
