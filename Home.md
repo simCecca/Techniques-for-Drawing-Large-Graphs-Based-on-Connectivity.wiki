@@ -38,6 +38,8 @@ two new visualization metaphors have been devised.
     * Interaction with the graph, being able to zoom and drag.
 
 ![spirale](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/internet.png)
-
+## Table of some elaborated graphs
+![table](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/tabellagrafi.png)
+![tecnologie](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/tecnologie.PNG)
 # **** under construction ****
 ## end of the wiki estimated for 20/11
