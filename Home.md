@@ -20,7 +20,13 @@ To obtain an effective visualization, the purpose was to identify techniques for
 * The structure of a graph's connectivity is planar and gives a high level abstraction of the various components.
 
 ## Analysis and Visualization Techniques
-
-
+Two new types of techniques have been implemented:
+* Study of the distribution of the components of a graph through the use of doubly logarithmic scales: allows to analyze the graph in statistics / mathematics terms by distributing its components according to their size in terms of arcs. In particular, it should be noted the use of the logarithmic scale for the analysis since the data of the graphs of these dimensions belong to different orders of magnitude and with a linear scale we would not see anything.
+![log-log](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/notredambicomp.png)
+* Representation of the structure realized through the conjunction of the bi- & tri-connected components of the graph: 
+two new visualization metaphors have been devised. 
+1. The graph can also be analyzed by means of a space filling representation, in which intuitiveness is acquired and the parent-child relationship of the various blocks of the structure deriving from the bi- & tri-connected components of the graph under this metaphor is taken into account.
+![treemap](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/notredamimplicitt.png)
+2. New visualization metaphor for large graphs based on connectivity, which makes use of visualization requirements, studied and conceived specifically in this project to solve this problem.
 # **** under construction ****
 ## end of the wiki estimated for 20/11
