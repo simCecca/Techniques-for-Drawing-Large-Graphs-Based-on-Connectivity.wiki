@@ -42,4 +42,3 @@ two new visualization metaphors have been devised.
 ![table](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/tabellagrafi.png)
 ![tecnologies](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/tecnologie.PNG)
 # **** under construction ****
-## end of the wiki estimated for 20/11
