@@ -47,4 +47,7 @@ two new visualization metaphors have been devised.
 Starting from a cut-vertex it can have many edges inside the bi-connected blocks to which it belongs, in particular these edges are of two types:
 * edges that have other cut-vertexes as endpoints 
 * edges that have as endpoints vertex inside one of the bi-connected blocks neighbors to the startpoint
+These edges in question have a very different dimensionality, for this reason they are appropriately integrated through logarithmic representations and interactions with the graph.
+The edges of these first type are represented by an interactio over the cut-verteces using the **Bezier Curves**.
+The other edges are represented with cones that have a width and a color that vary with their number with a logarithmic formula.
 
