@@ -42,4 +42,9 @@ two new visualization metaphors have been devised.
 ## Table of some elaborated graphs
 ![table](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/tabellagrafi.png)
 ![tecnologies](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/tecnologie.PNG)
-# **** under construction ****
+# Latest Implementations and Research Activities
+## Edges between cut-vertex and bi-connected blocks
+Starting from a cut-vertex it can have many edges inside the bi-connected blocks to which it belongs, in particular these edges are of two types:
+* edges that have other cut-vertexes as endpoints 
+* edges that have as endpoints vertex inside one of the bi-connected blocks neighbors to the startpoint
+
