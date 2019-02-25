@@ -59,3 +59,5 @@ The drawings in thi project use a policy for which:
 * if a bi-connected components is relatively small then it will be displayed completely
 * otherwise a new type of proxy graph will be used, which will display the nodes with the largest degree in the graph
 
+![newGraphs]
+(http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/newGraphs.png)
