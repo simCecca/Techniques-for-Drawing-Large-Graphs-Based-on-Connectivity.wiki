@@ -2,7 +2,7 @@
 In this project the visualization of large graphs was studied through an innovative study founded on visualization techniques that are based on the connectivity of the graph.
 
 ## Try and read about it:
-* Illustrative Video: https://youtu.be/fiwpnQyFUa4  (using an acer aspire of 2012 with dual core 1.8GHz and integrate GPU)
+* Illustrative Video: https://www.youtube.com/watch?v=CrzPEM2U7Dw
 * Try It: https://simcecca.github.io/Techniques-for-Drawing-Large-Graphs-Based-on-Connectivity/BCTreeDraw/index.html
 * Read about it: 
    * http://simonececcarelli.altervista.org/TesiMagistrale/SimoneCeccarelliTesiMagistrale.pdf  (Italian)
