@@ -3,7 +3,7 @@ In this project the visualization of large graphs was studied through an innovat
 
 ## Try and read about it:
 * Illustrative Video: https://youtu.be/fiwpnQyFUa4  (using an acer aspire of 2012 with dual core 1.8GHz and integrate GPU)
-* Try It: http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/index.html
+* Try It: https://simcecca.github.io/Techniques-for-Drawing-Large-Graphs-Based-on-Connectivity/BCTreeDraw/index.html
 * Read about it: 
    * http://simonececcarelli.altervista.org/TesiMagistrale/SimoneCeccarelliTesiMagistrale.pdf  (Italian)
    * Thesis presentation: http://simonececcarelli.altervista.org/TesiMagistrale/presentazioneSimoneCeccarelli.pptx (Italian)
